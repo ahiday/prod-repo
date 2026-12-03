@@ -1,0 +1,10 @@
+# Terraform's downloaded providers (big, can be re-downloaded)
+.terraform/
+SampleFile.py
+
+# State files (can contain secrets)
+*.tfstate
+*.tfstate.*
+
+# Variable files that might hold passwords or tokens
+*.tfvars
